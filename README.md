@@ -21,7 +21,7 @@ Crowd Sourced Science adds huge numbers of new experiment results to [Kerbal Spa
 
 #### Other contributors and thanks!
 * Jedilucas - Fix for randomization of science reports
-* voicey99 and ImAHungryMan - Science reports
+* voicey99, ImAHungryMan, thompson8964, astrolamb-gaming, arbsoup and hermannehrlich - Science reports
 * The KSP community - Science reports
 
 ### Contribute
